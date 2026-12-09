@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard de gestão financeira do projeto Fintech: saldo, entradas, saídas e despesas por categoria.">
+  <title>Fintech | Dashboard de Gestão Financeira</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-fin-fundo font-sans text-gray-900 antialiased">
+
+  <div class="flex min-h-screen flex-col md:flex-row">
+
+    <!-- Menu lateral (vira barra superior no mobile) -->
+    <aside class="bg-fin-marinho px-5 py-4 md:w-64 md:shrink-0 md:px-8 md:py-10">
+      <a href="index.html" class="inline-block text-white" aria-label="Fintech - página inicial">
+        <span class="text-4xl font-light md:text-6xl">Fin</span><span class="text-base font-medium md:text-xl">Tech</span>
+      </a>
+
+      <nav aria-label="Menu principal" class="mt-4 md:mt-16">
+        <ul class="flex flex-wrap gap-2 md:flex-col md:gap-3">
+          <li><a href="index.html" class="menu-link menu-link-ativo" aria-current="page">Dashboard</a></li>
+          <li><a href="#" class="menu-link">Transferência</a></li>
+          <li><a href="#" class="menu-link">Extrato</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="flex-1 p-4 sm:p-6 lg:p-10">
+      <h1 class="mb-6 text-2xl font-semibold text-fin-marinho md:text-3xl">Dashboard de Gestão Financeira</h1>
+
+      <!-- Cards de resumo -->
+      <section aria-label="Resumo financeiro" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="card-fin sm:col-span-2 lg:col-span-1">
+          <h2 class="card-fin-rotulo">Saldo Total</h2>
+          <p class="mt-3 text-3xl font-medium text-gray-900 xl:text-4xl">R$ 24.850,00</p>
+        </article>
+
+        <article class="card-fin">
+          <h2 class="card-fin-rotulo">Entradas (Outubro)</h2>
+          <p class="mt-3 text-3xl font-medium text-fin-entrada xl:text-4xl">+R$ 8.400,00</p>
+        </article>
+
+        <article class="card-fin">
+          <h2 class="card-fin-rotulo">Saídas (Outubro)</h2>
+          <p class="mt-3 text-3xl font-medium text-fin-saida xl:text-4xl">-R$ 3.260,00</p>
+        </article>
+      </section>
+
+      <!-- Gráfico de despesas por categoria -->
+      <section aria-labelledby="titulo-despesas" class="card-fin mx-auto mt-6 max-w-4xl p-5 sm:p-8 lg:mt-10">
+        <h2 id="titulo-despesas" class="text-lg text-gray-700">Distribuição de Despesas por Categoria</h2>
+
+        <ul class="mt-6 space-y-6">
+          <li>
+            <div class="flex items-baseline justify-between gap-2 text-sm text-gray-700">
+              <span>Alimentação e Supermercado</span>
+              <span class="font-medium">R$ 1.440,00 <span class="font-normal text-gray-500">(44%)</span></span>
+            </div>
+            <div class="barra-trilho mt-2" role="img" aria-label="44% das saídas">
+              <div class="barra-preenchida bg-sky-500" style="width: 44%"></div>
+            </div>
+          </li>
+
+          <li>
+            <div class="flex items-baseline justify-between gap-2 text-sm text-gray-700">
+              <span>Moradia e Contas Fixas</span>
+              <span class="font-medium">R$ 1.092,00 <span class="font-normal text-gray-500">(33%)</span></span>
+            </div>
+            <div class="barra-trilho mt-2" role="img" aria-label="33% das saídas">
+              <div class="barra-preenchida bg-amber-500" style="width: 33%"></div>
+            </div>
+          </li>
+
+          <li>
+            <div class="flex items-baseline justify-between gap-2 text-sm text-gray-700">
+              <span>Transporte e Combustível</span>
+              <span class="font-medium">R$ 305,00 <span class="font-normal text-gray-500">(9%)</span></span>
+            </div>
+            <div class="barra-trilho mt-2" role="img" aria-label="9% das saídas">
+              <div class="barra-preenchida bg-green-400" style="width: 9%"></div>
+            </div>
+          </li>
+
+          <li>
+            <div class="flex items-baseline justify-between gap-2 text-sm text-gray-700">
+              <span>Lazer e Entretenimento</span>
+              <span class="font-medium">R$ 150,00 <span class="font-normal text-gray-500">(5%)</span></span>
+            </div>
+            <div class="barra-trilho mt-2" role="img" aria-label="5% das saídas">
+              <div class="barra-preenchida bg-red-400" style="width: 5%"></div>
+            </div>
+          </li>
+
+          <li>
+            <div class="flex items-baseline justify-between gap-2 text-sm text-gray-700">
+              <span>Outros</span>
+              <span class="font-medium">R$ 273,00 <span class="font-normal text-gray-500">(8%)</span></span>
+            </div>
+            <div class="barra-trilho mt-2" role="img" aria-label="8% das saídas">
+              <div class="barra-preenchida bg-slate-400" style="width: 8%"></div>
+            </div>
+          </li>
+        </ul>
+
+        <p class="mt-6 border-t border-gray-200 pt-4 text-sm text-gray-600">
+          Total de saídas em outubro: <strong class="text-fin-saida">R$ 3.260,00</strong>
+        </p>
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>

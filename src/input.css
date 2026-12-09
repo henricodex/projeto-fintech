@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Padrões de identidade visual do Fintech (componentes reutilizáveis) */
+@layer components {
+  .card-fin {
+    @apply rounded-2xl bg-white p-5 shadow-sm;
+  }
+  .card-fin-rotulo {
+    @apply text-sm text-gray-600;
+  }
+  .menu-link {
+    @apply block rounded-full px-5 py-2 text-lg text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white;
+  }
+  .menu-link-ativo {
+    @apply bg-fin-petroleo hover:bg-fin-petroleo;
+  }
+  .barra-trilho {
+    @apply h-3 w-full rounded-full bg-gray-100;
+  }
+  .barra-preenchida {
+    @apply h-3 rounded-full;
+  }
+}
